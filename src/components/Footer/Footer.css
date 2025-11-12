@@ -1,0 +1,12 @@
+.footer{
+    background-color: black;
+    padding: 20px;
+    width: 100%;
+    color: white;
+    bottom: 0;
+    position: fixed;
+    
+}
+.footer-h1{
+    text-align: center;
+}
